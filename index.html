@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<title>Happy Monthsary</title>
+
+<!-- Bootstrap -->
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+
+<style>
+    body {
+        background: linear-gradient(135deg, #ff9a9e, #fad0c4);
+        font-family: "Poppins", sans-serif;
+        overflow-x: hidden;
+        position: relative;
+    }
+
+    /* Floating Hearts */
+    .heart-float {
+        position: fixed;
+        bottom: -10px;
+        font-size: 25px;
+        color: #ff4b6e;
+        animation: floatUp 6s linear infinite;
+        opacity: 0.7;
+    }
+    @keyframes floatUp {
+        0% { transform: translateY(0) scale(1); opacity: 0.8; }
+        100% { transform: translateY(-120vh) scale(1.5); opacity: 0; }
+    }
+
+
+    @keyframes balloonRise {
+        0% { transform: translateY(0); }
+        100% { transform: translateY(-120vh); }
+    }
+
+    /* Card */
+    .card {
+        border-radius: 25px;
+        box-shadow: 0 8px 25px rgba(0, 0, 0, 0.2);
+    }
+
+    /* Beating Heart */
+    .heart {
+        font-size: 80px;
+        color: #ff4b6e;
+        animation: beat 1.2s infinite;
+    }
+    @keyframes beat {
+        0% { transform: scale(1); }
+        50% { transform: scale(1.25); }
+        100% { transform: scale(1); }
+    }
+
+    /* Glitter Effect */
+    .sparkle {
+        position: fixed;
+        width: 6px;
+        height: 6px;
+        background: white;
+        border-radius: 50%;
+        animation: sparkleAnim 4s linear infinite;
+        opacity: 0.7;
+    }
+    @keyframes sparkleAnim {
+        0% { transform: translateY(0) scale(1); opacity: 1; }
+        100% { transform: translateY(-100vh) scale(0); opacity: 0; }
+    }
+
+   
+    /* Slideshow */
+    .slide-img {
+        width: 70%;
+        border-radius: 15px;
+    }
+
+    /* Love Letter */
+    .letter {
+        background: #fff;
+        padding: 20px;
+        border-radius: 15px;
+        box-shadow: 0 4px 15px rgba(0,0,0,0.2);
+    }
+
+</style>
+</head>
+
+<body>
+
+<!--  Floating Hearts  -->
+<script>
+setInterval(() => {
+    const heart = document.createElement("div");
+    heart.className = "heart-float";
+    heart.style.left = Math.random() * 100 + "vw";
+    heart.innerHTML = "😚";
+    document.body.appendChild(heart);
+    setTimeout(() => heart.remove(), 6000);
+}, 500);
+</script>
+
+<script>
+setInterval(() => {
+    const heart = document.createElement("div");
+    heart.className = "heart-float";
+    heart.style.left = Math.random() * 100 + "vw";
+    heart.innerHTML = "💐";
+    document.body.appendChild(heart);
+    setTimeout(() => heart.remove(), 6000);
+}, 500);
+</script>
+
+<script>
+setInterval(() => {
+    const heart = document.createElement("div");
+    heart.className = "heart-float";
+    heart.style.left = Math.random() * 100 + "vw";
+    heart.innerHTML = "🥰";
+    document.body.appendChild(heart);
+    setTimeout(() => heart.remove(), 6000);
+}, 500);
+</script>
+
+
+<!-- Sparkles -->
+<script>
+setInterval(() => {
+    const sp = document.createElement("div");
+    sp.className = "sparkle";
+    sp.style.left = Math.random() * 100 + "vw";
+    sp.style.top = Math.random() * 100 + "vh";
+    document.body.appendChild(sp);
+    setTimeout(() => sp.remove(), 4000);
+}, 300);
+</script>
+
+<!-- Balloons -->
+
+<div class="container py-5">
+    <div class="row justify-content-center">
+        <div class="col-md-7">
+
+            <div class="card text-center p-4">
+                <div class="heart">💐🩷
+</div>
+
+                <h2 class="fw-bold mt-3">Happy monthsary mylove🥰</h2>
+
+                <!-- Slideshow -->
+                <h4 class="mb-3 fw-bold"></h4>
+                <div id="carouselExample" class="carousel slide mb-3" data-bs-ride="carousel">
+                    <div class="carousel-inner">
+                        <div class="carousel-item active">
+                            <img class="slide-img" src="media/22c3efc8-0e6e-4557-b6ec-f8c101b3893f.jpg">
+                        </div>
+                        <div class="carousel-item">
+                            <img class="slide-img" src="media/ff00687b-5b72-4d91-b6e6-1e86ab0bf0e0.jpg">
+                        </div>
+                        <div class="carousel-item">
+                            <img class="slide-img" src="media/355e33df-47ec-4e88-9cea-c67f1938cc12.jpg">
+                        </div>
+                         <div class="carousel-item">
+                            <img class="slide-img" src="media/f11c2177-8860-441f-bccc-14c364208c05.jpg">
+                        </div>
+                        <div class="carousel-item">
+                            <img class="slide-img" src="media/f11c2177-8860-441f-bccc-14c364208c05.jpg">
+                            </div>
+                        <div class="carousel-item">
+                            <img class="slide-img" src="media/4937abac-ea85-4008-9e68-bf9bd5ce04c0.jpg">
+                        </div>
+                    </div>
+                </div>
+
+                <div class="container mt-4">
+
+  <video class="w-50 rounded shadow" controls>
+    <source src="media/Screen_Recording_20251018_014459.mp4" type="video/mp4">
+  </video>
+</div>
+
+<video class="w-50 rounded shadow" controls>
+    <source src="media/4213052a-0081-4344-9d2e-2347c351354e.mp4" type="video/mp4">
+  </video>
+</div>
+
+
+
+
+               
+
+                <script>
+                document.getElementById("giftBox").onclick = function () {
+                    this.style.transform = "scale(0)";
+                    setTimeout(() => {
+                        document.getElementById("giftMessage").style.display = "block";
+                    }, 500);
+                };
+                </script>
+
+                <hr>
+
+                <!-- Love Letter -->
+                <div class="letter mt-3">
+                    hiii mylove happy happy 11th monthsary satin omg
+                    babi malapit na tayo mag 1 year im so happy to
+                    us kase kinaya natin pareho kahit malayo sa isat
+                    isa isang patunay na matibay ang pag iibigan nating
+                    dalawa and thankyousomuch babii kase nanjan ka palagi
+                    para sakin always remember babii nandito lang ako palagi
+                    para sayo and mag papasko tayo together and new year with my
+                    future wifey same ugali parin naman haharapin ko sa new year HAHAHAHA
+                    or baka may bago kang illabas na ugali emeee basta yun babii mahal na mahal 
+                    po kita so much galingan mo palagi sa skol kase im always here proud 
+                    na proud sayoo thankyouu for treating me so well myloveee mwaaaahhpps
+                    yun langs babiii stay strong to us my lil dragon 🥰🥰
+
+                </div>
+
+                <a class="btn btn-danger mt-4 px-4" style="border-radius:20px;">
+                    iloveyouuusomuchh mylovee mwaaah🥰🥰
+                </a>
+            </div>
+
+        </div>
+    </div>
+</div>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
